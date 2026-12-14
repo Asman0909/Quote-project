@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quote or Joke Generator</title>
+    <link rel="icon" href="images.png">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main>
+
+        <section>
+            <h2>Quote of the Day</h2>
+            <div class="box">
+                <p id="dailyQuote">Loading...</p>
+                <p id="dailyAuthor"></p>
+            </div>
+        </section>
+
+        <section>
+            <h2>Generator</h2>
+
+            <div class="buttons">
+                <button id="quoteBtn">Quotes</button>
+                <button id="jokeBtn">Jokes</button>
+            </div>
+
+            <div class="box">
+                <p id="quote">Click Generate to start!</p>
+                <p id="author"></p>
+
+                <button id="generateBtn">Generate</button>
+                <button id="favoriteBtn">Add to Favorites</button>
+                <button id="copyBtn">Copy</button>
+                <button id="shareBtn">Share</button>
+
+                <p id="message"></p>
+            </div>
+        </section>
+
+        <section>
+            <h2>Categories</h2>
+
+            <div class="buttons">
+                <button class="category" data-category="all">All</button>
+                <button class="category" data-category="motivation">Motivation</button>
+                <button class="category" data-category="love">Love</button>
+                <button class="category" data-category="life">Life</button>
+                <button class="category" data-category="success">Success</button>
+                <button class="category" data-category="philosophy">Philosophy</button>
+            </div>
+        </section>
+
+        <section>
+            <h2>Search Quotes</h2>
+
+            <input type="text" id="searchInput"
+                placeholder="Enter author or keyword">
+
+            <button id="searchBtn">Search</button>
+
+            <div id="searchResults"></div>
+        </section>
+
+        <section>
+            <h2>My Favorite Quotes</h2>
+            <div id="favorites"></div>
+        </section>
+
+    </main>
+    
+    <script src="script.js"></script>
+</body>
+</html>

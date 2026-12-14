@@ -1,0 +1,106 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f2f4f8;
+    margin: 0;
+    color: #222;
+}
+
+header {
+    background-color: #4267b2;
+    color: white;
+    text-align: center;
+    padding: 30px;
+}
+
+header h1 {
+    margin: 0;
+}
+
+main {
+    width: 85%;
+    max-width: 800px;
+    margin: 30px auto;
+}
+
+section {
+    background-color: white;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+}
+
+h2 {
+    color: #4267b2;
+}
+
+.box {
+    background-color: #f2f4f8;
+    padding: 20px;
+    border-radius: 8px;
+    text-align: center;
+    margin-top: 15px;
+}
+
+#quote, #dailyQuote {
+    font-size: 20px;
+    line-height: 1.5;
+}
+
+#author, #dailyAuthor {
+    color: #666;
+}
+
+button {
+    background-color: #4267b2;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    margin: 5px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #29487d;
+}
+
+.buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 5px;
+}
+
+input {
+    padding: 12px;
+    width: 65%;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.result, .favorite {
+    background-color: #f2f4f8;
+    padding: 15px;
+    margin-top: 10px;
+    border-radius: 5px;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #4267b2;
+    color: white;
+}
+
+@media (max-width: 600px) {
+    main {
+        width: 92%;
+    }
+
+    input {
+        width: 90%;
+    }
+
+    header h1 {
+        font-size: 24px;
+    }
+}
